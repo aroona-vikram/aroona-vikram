@@ -74,5 +74,5 @@
 ---
 
 <p align="center">
-  <i>Open to AI automation and software engineering opportunities in Europe.</i>
+  <i>Open to AI automation and software engineering opportunities</i>
 </p>
